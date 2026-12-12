@@ -1,27 +1,17 @@
-# InputTxtImage
+# 圖文輸入與清單介面
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 1.4.3.
+> **歷史範例**　本專案保留舊版介面供閱讀。相依套件仍有安全警示，請勿公開部署建置檔或使用私人圖片測試。
 
-## Development server
+這份 2017 年的 Angular 4 介面草稿把文字輸入、圖片選擇和清單放在同一頁，方便對照表單與表格的排版。
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+## 畫面已經做到哪裡
 
-## Code scaffolding
+- [畫面範本](src/app/app.component.html) 包含文字欄位、接受圖片類型的檔案選擇器，以及一筆固定的表格範例。
+- [元件程式](src/app/app.component.ts) 宣告文字、圖片與清單欄位。「新增文字與圖片」、「編輯」和「刪除」目前只有視覺樣式，沒有綁定事件。
+- [當時的建置檔](publish/) 和 [第三方授權聲明](publish/3rdpartylicenses.txt) 保留作為版面參考。
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+選擇檔案不會上傳圖片或儲存資料。若要接續練習，可先讓文字欄位新增一列，再加入本機圖片預覽。
 
-## Build
+## 原始開發方式
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. Use the `-prod` flag for a production build.
-
-## Running unit tests
-
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via [Protractor](http://www.protractortest.org/).
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI README](https://github.com/angular/angular-cli/blob/master/README.md).
+[package.json](package.json) 指定 Angular CLI 1.4.3。重建相容的隔離環境後，可用 `npm start` 開啟開發伺服器，`npm run build` 建置專案。原始測試腳本為 `npm test` 和 `npm run e2e`。
